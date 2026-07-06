@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog & Videos — New Vision Auto Care</title>
+<meta name="description" content="Watch New Vision Auto Care's latest videos — car tips, maintenance guides, and behind-the-scenes content from our workshop in Lagos.">
+<meta name="theme-color" content="#070707">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="New Vision Auto Care">
+<meta property="og:title" content="Blog & Videos — New Vision Auto Care">
+<meta property="og:description" content="Car tips, maintenance guides, and workshop videos from New Vision Auto Care in Lagos.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=1200&auto=format&fit=crop">
+<meta property="og:url" content="https://newvisionautocare.com/blog">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog & Videos — New Vision Auto Care">
+<meta name="twitter:description" content="Car tips and maintenance videos from our Lagos workshop.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="Assets/favicon.webp" type="image/webp">
+<link rel="apple-touch-icon" href="Assets/favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Lora:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070707;--accent:#ff1726;--accent-dark:#b10f1a;--muted:#bdbdbd;--max-width:1200px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#e6e6e6;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:var(--accent);text-decoration:none}
+.container-max{max-width:var(--max-width);margin:0 auto;padding:0 16px}
+.navbar{background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.65));border-bottom:1px solid rgba(255,255,255,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.navbar-brand{color:#fff!important;font-weight:700;font-size:17px}
+.nav-link{color:rgba(255,255,255,.78)!important;transition:color .18s}
+.nav-link:hover,.nav-link.active{color:var(--accent)!important}
+.btn-nav-cta{background:linear-gradient(90deg,var(--accent),var(--accent-dark))!important;border-radius:999px!important;padding:7px 18px!important;font-weight:600;color:#fff!important;transition:opacity .18s!important}
+.btn-nav-cta:hover{opacity:.88!important}
+.hero{background:linear-gradient(180deg,rgba(0,0,0,.62),rgba(177,15,26,.2)),url('https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=1600&auto=format&fit=crop')center/cover no-repeat;padding:80px 20px;text-align:center;color:#fff}
+.hero h1{font-size:clamp(24px,5vw,44px);font-weight:700;margin:0 0 12px}
+.hero p{color:var(--muted);font-family:'Lora',serif;margin:0 auto;max-width:720px}
+/* VIDEO GRID */
+.video-card{background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.05);border-radius:14px;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;cursor:pointer;height:100%}
+.video-card:hover{transform:translateY(-6px);box-shadow:0 14px 36px rgba(0,0,0,.65)}
+.thumb-wrap{position:relative;overflow:hidden;padding-top:56.25%}
+.thumb-wrap img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.video-card:hover .thumb-wrap img{transform:scale(1.04)}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;background:rgba(255,23,38,.88);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.5);transition:transform .2s}
+.video-card:hover .play-btn{transform:translate(-50%,-50%) scale(1.12)}
+.vid-meta{padding:16px}
+.vid-meta h6{font-weight:700;color:#fff;margin:0 0 6px;font-size:15px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vid-meta .date{color:var(--muted);font-size:12px}
+/* SKELETON */
+.skeleton{background:linear-gradient(90deg,rgba(255,255,255,.04) 25%,rgba(255,255,255,.08) 50%,rgba(255,255,255,.04) 75%);background-size:200% 100%;animation:shimmer 1.5s infinite;border-radius:8px}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.skel-thumb{padding-top:56.25%;width:100%;border-radius:0}
+.skel-text{height:14px;margin-bottom:8px}
+.skel-text.short{width:60%}
+/* MODAL */
+.modal-content{background:#0a0a0a;border:1px solid rgba(255,255,255,.06)}
+.modal-body{padding:0}
+.video-frame{width:100%;aspect-ratio:16/9;border:none;display:block}
+/* ERROR */
+.error-box{text-align:center;padding:48px 20px;color:var(--muted)}
+.error-box i{font-size:48px;color:var(--accent);margin-bottom:14px}
+/* FOOTER */
+.site-footer{background:linear-gradient(180deg,#050505,#0a0a0a);color:#bdbdbd;padding:52px 0;border-top:1px solid rgba(255,255,255,.04)}
+.site-footer h6{color:#fff;font-weight:700;margin-bottom:14px}
+.site-footer a{color:#cfcfcf}.site-footer a:hover{color:var(--accent)}
+.site-footer ul.list-unstyled li{margin-bottom:7px}
+.lets-talk{background:linear-gradient(90deg,rgba(255,23,38,.1),rgba(0,0,0,.02));padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,.04)}
+.social a{color:#fff;font-size:20px;opacity:.82;transition:opacity .18s,color .18s}.social a:hover{opacity:1;color:var(--accent)}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:1050;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 4px 22px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s}
+.float-wa:hover{transform:scale(1.1);box-shadow:0 6px 30px rgba(37,211,102,.55);color:#fff}
+#backTop{position:fixed;right:20px;bottom:86px;z-index:1049;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.12);color:#fff;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-size:14px}
+#backTop.visible{opacity:1;visibility:visible}
+#backTop:hover{background:rgba(255,255,255,.18)}
+@media(max-width:768px){.hero{padding:60px 14px}}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container container-max">
+    <a class="navbar-brand" href="index.html">New Vision Auto Care</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nvNav" aria-controls="nvNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nvNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item ms-lg-2"><a class="nav-link btn-nav-cta" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1 data-aos="fade-up">Tips, Guides &amp; Workshop Videos</h1>
+  <p data-aos="fade-up" data-aos-delay="80">Watch our latest videos — car maintenance tips, diagnostic walkthroughs, and behind-the-scenes content from our Lagos workshop.</p>
+</header>
+
+<!-- VIDEO GRID -->
+<section style="padding:70px 0">
+  <div class="container container-max">
+    <div id="videoGrid" class="row g-4">
+      <!-- Skeleton placeholders shown while loading -->
+      <div class="col-md-4 skeleton-card"><div class="video-card"><div class="thumb-wrap skeleton skel-thumb"></div><div class="vid-meta"><div class="skeleton skel-text"></div><div class="skeleton skel-text short"></div></div></div></div>
+      <div class="col-md-4 skeleton-card"><div class="video-card"><div class="thumb-wrap skeleton skel-thumb"></div><div class="vid-meta"><div class="skeleton skel-text"></div><div class="skeleton skel-text short"></div></div></div></div>
+      <div class="col-md-4 skeleton-card"><div class="video-card"><div class="thumb-wrap skeleton skel-thumb"></div><div class="vid-meta"><div class="skeleton skel-text"></div><div class="skeleton skel-text short"></div></div></div></div>
+    </div>
+    <div id="loadMoreWrap" style="text-align:center;margin-top:36px;display:none">
+      <button id="loadMoreBtn" style="background:linear-gradient(90deg,var(--accent),var(--accent-dark));border:none;color:#fff;padding:11px 28px;border-radius:999px;font-weight:600;cursor:pointer">Load More Videos</button>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header border-0 py-2 px-3">
+        <h6 class="modal-title text-white" id="videoModalLabel" style="font-size:14px;margin:0"></h6>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <iframe id="videoFrame" class="video-frame" src="" title="YouTube video" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container container-max">
+    <div class="row gy-4">
+      <div class="col-lg-4"><h6>Quick Links</h6><ul class="list-unstyled"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="col-lg-4"><h6>Let's Talk</h6><div class="lets-talk"><p style="margin:0;color:#fff;font-weight:600">Call / WhatsApp</p><p style="font-weight:700;margin:6px 0;font-size:18px">+234 805 431 5588</p><p style="color:var(--muted);margin:0">Oregun, Ikeja — Lagos</p><div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-outline-light btn-sm" href="tel:+2348054315588"><i class="fa-solid fa-phone me-1"></i> Call</a><a class="btn btn-outline-light btn-sm" href="https://wa.me/2348054315588" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp me-1"></i> WhatsApp</a></div></div></div>
+      <div class="col-lg-4"><h6>Connect With Us</h6><div class="social mb-3"><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram" class="ms-3"><i class="fab fa-instagram"></i></a><a href="https://youtube.com/@newvisionautocare?si=dYLxPsK-rlBriKcc" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="ms-3"><i class="fab fa-youtube"></i></a></div><p style="color:var(--muted);font-size:13px">info@newvisionautocare.com<br>Oregun, Ikeja, Lagos, Nigeria</p></div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,.05);margin:28px 0">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div style="color:var(--muted);font-size:13px">© <span class="cur-year"></span> New Vision Auto Care. All rights reserved.</div>
+      <div style="color:var(--muted);font-size:13px"><a href="contact.html" style="color:var(--muted)">Contact</a> &nbsp;·&nbsp; <a href="faq.html" style="color:var(--muted)">FAQ</a></div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/2348054315588" target="_blank" rel="noopener noreferrer" class="float-wa" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<button id="backTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa-solid fa-chevron-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({duration:900,once:true});
+document.querySelectorAll('.cur-year').forEach(el=>el.textContent=new Date().getFullYear());
+const backTop=document.getElementById('backTop');
+window.addEventListener('scroll',()=>backTop.classList.toggle('visible',window.scrollY>420));
+
+/* ─────────────────────────────────────────────────
+   YOUTUBE CONFIG
+   ───────────────────────────────────────────────── */
+const CHANNEL_HANDLE = '@newvisionautocare';
+const API_KEY        = 'AIzaSyAJoPKOrsNCc9AYvPNooIphUTy0MZYsHIY';
+const MAX_PER_PAGE   = 9;
+
+let nextPageToken = '';
+let totalLoaded   = 0;
+const grid = document.getElementById('videoGrid');
+const loadMoreWrap = document.getElementById('loadMoreWrap');
+const loadMoreBtn  = document.getElementById('loadMoreBtn');
+
+function formatDate(iso){
+  return new Date(iso).toLocaleDateString('en-NG',{day:'numeric',month:'short',year:'numeric'});
+}
+
+function buildCard(item){
+  const vid = item.id.videoId;
+  const title = item.snippet.title;
+  const thumb = item.snippet.thumbnails.medium.url;
+  const date  = formatDate(item.snippet.publishedAt);
+  return `
+    <div class="col-md-6 col-lg-4" data-aos="fade-up">
+      <div class="video-card h-100" onclick="openVideo('${vid}','${title.replace(/'/g,"\\'")}')">
+        <div class="thumb-wrap">
+          <img src="${thumb}" alt="${title}" loading="lazy">
+          <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+        </div>
+        <div class="vid-meta">
+          <h6>${title}</h6>
+          <span class="date"><i class="fa-regular fa-calendar me-1"></i>${date}</span>
+        </div>
+      </div>
+    </div>`;
+}
+
+function showError(msg){
+  grid.innerHTML=`<div class="col-12"><div class="error-box"><i class="fa-brands fa-youtube"></i><p>${msg}</p><p style="font-size:14px;margin-top:8px"><a href="https://youtube.com/${CHANNEL_HANDLE}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Visit our YouTube channel →</a></p></div></div>`;
+}
+
+async function fetchVideos(pageToken=''){
+  try{
+    const url=`https://www.googleapis.com/youtube/v3/search?part=snippet&forHandle=${encodeURIComponent(CHANNEL_HANDLE)}&maxResults=${MAX_PER_PAGE}&order=date&type=video&key=${API_KEY}${pageToken?'&pageToken='+pageToken:''}`;
+    const res=await fetch(url);
+    const data=await res.json();
+    
+    if(data.error){
+      showError('Could not load videos. Please check your YouTube API configuration constraints.');
+      console.error('YouTube API response error details:', data.error);
+      return;
+    }
+    if(!data.items||data.items.length===0){
+      showError('No videos found on this channel yet.');
+      return;
+    }
+    
+    if(!pageToken) grid.innerHTML='';
+    data.items.forEach(item=>{if(item.id.videoId) grid.insertAdjacentHTML('beforeend',buildCard(item));});
+    
+    totalLoaded+=data.items.length;
+    nextPageToken=data.nextPageToken||'';
+    loadMoreWrap.style.display=nextPageToken?'block':'none';
+  }catch(err){
+    showError('Unable to fetch videos right now. Please try again later.');
+    console.error('YouTube API catch error handler:',err);
+  }
+}
+
+loadMoreBtn.addEventListener('click',()=>{
+  loadMoreBtn.disabled=true;loadMoreBtn.textContent='Loading...';
+  fetchVideos(nextPageToken).then(()=>{loadMoreBtn.disabled=false;loadMoreBtn.textContent='Load More Videos';});
+});
+
+const videoModal=document.getElementById('videoModal');
+const videoFrame=document.getElementById('videoFrame');
+const videoModalLabel=document.getElementById('videoModalLabel');
+
+function openVideo(id,title){
+  videoFrame.src=`https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+  videoModalLabel.textContent=title;
+  new bootstrap.Modal(videoModal).show();
+}
+videoModal.addEventListener('hidden.bs.modal',()=>{videoFrame.src='';});
+
+// Auto-run video stream retrieval on boot
+fetchVideos();
+</script>
+</body>
+</html>

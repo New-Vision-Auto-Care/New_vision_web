@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /Assets/
+Allow: /Assets/favicon.webp
+
+Sitemap: https://newvisionautocare.com/sitemap.xml

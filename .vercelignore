@@ -1,0 +1,10 @@
+# Draft / work-in-progress pages — excluded from Vercel deployment
+newvision.html
+alt.html
+_env
+
+# Dev files
+*.md
+*.log
+.DS_Store
+node_modules/
